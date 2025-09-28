@@ -1,0 +1,39 @@
+$custom-grid-breakpoints: (
+        xxl: 1560px
+);
+
+// Import Bootstrap functions, variables, and mixins
+@import "../node_modules/bootstrap/scss/functions";
+@import "../node_modules/bootstrap/scss/variables";
+@import "../node_modules/bootstrap/scss/mixins";
+
+// Merge the custom breakpoints with the default Bootstrap breakpoints
+$grid-breakpoints: map-merge($grid-breakpoints, $custom-grid-breakpoints);
+
+// Import the rest of Bootstrap files
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --white: #ffffff;
+    --baby-blue: #8FD4E9;
+    --dark-blue: #120867;
+
+    --color-background: var(--baby-blue);
+    --color-heading: var(--dark-blue);
+    --color-text: var(--white);
+}
+
+body {
+    background-color: var(--color-background);
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+h1 {
+    color: var(--color-heading);
+}
